@@ -4,6 +4,7 @@ var d = desktops()[0];
 if (d.widgets("arvv.widget.notes").length > 0) {
     print("already there");
 } else {
-    d.addWidget("arvv.widget.notes", 1184, 94, 304, 256); // x, y, width, height
+    var right = screenGeometry(d.screen).width - 48 - 304; // 48 px from the right edge
+    d.addWidget("arvv.widget.notes", right, 94, 304, 256); // x, y, width, height
     print("added");
 }
