@@ -1,0 +1,16 @@
+# Spanish translation for ARVV Notes Widget.
+# SPDX-License-Identifier: GPL-3.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: arvv-widget-notes\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Write here..."
+msgstr "Escribe aquí..."
+
+msgid "Notes"
+msgstr "Notas"
