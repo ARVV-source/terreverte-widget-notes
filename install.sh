@@ -55,9 +55,9 @@ for po in sorted(po_dir.glob('*.po')):
 PY
 }
 
-compile_translations "$here/po" "$here/package/contents/locale" plasma_applet_arvv.widget.notes
+compile_translations "$here/po" "$here/package/contents/locale" plasma_applet_terreverte.widget.notes
 
-target=${XDG_DATA_HOME:-$HOME/.local/share}/plasma/plasmoids/arvv.widget.notes
+target=${XDG_DATA_HOME:-$HOME/.local/share}/plasma/plasmoids/terreverte.widget.notes
 updated=no
 if [[ ! -d $target ]]; then
   kpackagetool6 -t Plasma/Applet -i package

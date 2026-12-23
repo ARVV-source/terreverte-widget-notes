@@ -1,4 +1,4 @@
-# ARVV Notes Widget
+# Terreverte Notes Widget
 
 Quick notes for the KDE Plasma 6 desktop. They save by themselves and use the system colors.
 

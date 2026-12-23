@@ -1,9 +1,9 @@
 {
     "KPackageStructure": "Plasma/Applet",
     "KPlugin": {
-        "Id": "arvv.widget.notes",
-        "Name": "ARVV Notes Widget",
-        "Name[es]": "ARVV Widget Notas",
+        "Id": "terreverte.widget.notes",
+        "Name": "Terreverte Notes Widget",
+        "Name[es]": "Terreverte Widget Notas",
         "Description": "Quick notes that save themselves",
         "Description[es]": "Notas rápidas que se guardan solas",
         "Icon": "note",
